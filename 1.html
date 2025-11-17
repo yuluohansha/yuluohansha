@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+  <canvas id="financial-chart" width="800" height="500"></canvas>
+  <div class="style-panel">
+    <!-- 颜色配置 -->
+    <div class="section">
+      <h3>颜色方案</h3>
+      <div class="color-picker">
+        <label>收入柱颜色</label>
+        <input type="color" id="income-color" value="#ff6347">
+        <label>支出柱颜色</label>
+        <input type="color" id="expense-color" value="#3cb371">
+        <label>盈余柱颜色</label>
+        <input type="color" id="surplus-color" value="#7b68ee">
+      </div>
+    </div>
+
+    <!-- 柱形间距 -->
+    <div class="section">
+      <h3>柱形间距</h3>
+      <input type="range" id="bar-spacing" min="0" max="80" value="30">
+      <span id="spacing-value">30</span>
+    </div>
+
+    <!-- 柱形圆角 -->
+    <div class="section">
+      <h3>柱形圆角</h3>
+      <input type="range" id="corner-radius" min="0" max="20" value="0">
+      <span id="radius-value">0</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>
